@@ -15,9 +15,7 @@ use std::process::ExitCode;
 
 use agetty::{Getty, GettyConfig};
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-agetty [options] <tty> [baud]\n\
+const USAGE: &str = "usage: sigmaos-agetty [options] <tty> [baud]\n\
          \n\
          options:\n\
          \x20 -n, --autologin USER    autologin as USER\n\
@@ -25,9 +23,16 @@ fn usage() -> ! {
          \x20 --issue FILE            issue banner (default /etc/issue)\n\
          \x20 --noclear               don't clear screen\n\
          \x20 --norespawn             don't respawn after login exits\n\
-         \x20 --login-arg ARG         extra arg forwarded to login"
-    );
+         \x20 --login-arg ARG         extra arg forwarded to login";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -36,7 +41,7 @@ fn main() -> ExitCode {
     let mut it = std::env::args().skip(1).peekable();
     while let Some(a) = it.next() {
         match a.as_str() {
-            "-h" | "--help" => usage(),
+            "-h" | "--help" => help(),
             "-n" | "--autologin" => {
                 cfg.autologin = it.next();
                 if cfg.autologin.is_none() {
