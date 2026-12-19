@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agetty-maintenance
-description: Maintain SigmaOS-agetty (system): agetty component
+description: "Maintain SigmaOS-agetty (system): agetty component"
 ---
 
 # SigmaOS-agetty Maintenance & Parity Skill
