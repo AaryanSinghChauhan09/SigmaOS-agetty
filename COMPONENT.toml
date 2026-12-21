@@ -7,7 +7,7 @@ description = "terminal getty — spawns a login session on a tty"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-agetty"]
 depends_on = []
 
 [maturity]
