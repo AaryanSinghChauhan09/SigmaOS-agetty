@@ -4,7 +4,7 @@ agetty component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-agetty`
 - **Maturity:** Implemented
 - **Language:** rust
 
