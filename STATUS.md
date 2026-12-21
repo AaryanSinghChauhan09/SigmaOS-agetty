@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** agetty component
+- **Description:** terminal getty — spawns a login session on a tty
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-agetty` · Version `0.1.0` · Kind `user_management` · Category `User Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

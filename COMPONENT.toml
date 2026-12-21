@@ -3,7 +3,7 @@ name = "SigmaOS-agetty"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "agetty component"
+description = "terminal getty — spawns a login session on a tty"
 upstream = []
 
 [contract]
