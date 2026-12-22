@@ -1,6 +1,6 @@
 # SigmaOS-agetty
 
-- **Description:** agetty component
+- **Description:** terminal getty — spawns a login session on a tty
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~431 non-empty LOC
 - **Tests:** `tests/` present
