@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "terminal getty — spawns a login session on a tty"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
